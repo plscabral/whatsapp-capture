@@ -1,0 +1,33 @@
+{
+  "name": "whatsapp-crawler",
+  "version": "1.0.0",
+  "description": "WhatsApp QR crawler and professional Excel exporter",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node --import tsx src/index.ts",
+    "export": "npm run dev --",
+    "test": "node --import tsx --test test/**/*.test.ts",
+    "build": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "whatsapp",
+    "excel",
+    "crawler",
+    "automation"
+  ],
+  "author": "plscabral",
+  "license": "ISC",
+  "dependencies": {
+    "dayjs": "^1.11.13",
+    "exceljs": "^4.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "@types/qrcode-terminal": "^0.12.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}

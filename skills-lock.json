@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "skills": {
+    "excel-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "computedHash": "0580e0c2f19d4854e42f5ea2b484727816f4756188bbc70df68be69307ef515a"
+    },
+    "whatsapp": {
+      "source": "membranedev/application-skills",
+      "sourceType": "github",
+      "computedHash": "f8300ea8bd4c0d2946498498b9601bdbe61fed7660eabb174c8051134aa577ff"
+    }
+  }
+}
